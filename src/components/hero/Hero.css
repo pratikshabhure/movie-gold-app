@@ -1,0 +1,100 @@
+.hero-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-slide {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  color: white;
+}
+
+.hero-poster {
+  flex-shrink: 0;
+  width: 200px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+.hero-poster img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-info {
+  flex-grow: 1;
+  margin-left: 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.play-button {
+  background-color: #f4c10f;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 25px;
+  color: #0d253f;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.play-button:hover {
+  background-color: #d4a50a;
+  color: white;
+  font-size: 32px;
+}
+
+.reviews-button {
+  background-color: #01b4e4;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  height: 40px;
+  align-self: center;
+}
+
+.reviews-button:hover {
+  background-color: #90cea1;
+}
+
+@media only screen and (max-width:800px){
+  .movie-detail{
+    flex-direction: column;
+    align-items: center;
+    top: 20px;
+  }
+}

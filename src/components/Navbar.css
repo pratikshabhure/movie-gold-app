@@ -1,0 +1,82 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0d253f;
+  padding: 10px 20px;
+  color: white;
+  font-family: 'Arial', sans-serif;
+}
+
+.navbar-logo a {
+  color: #f4c10f;
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.navbar-links li a:hover {
+  color: #f4c10f;
+}
+
+.navbar-auth {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 6px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn {
+  background-color: transparent;
+  color: white !important;
+  border: 1px solid white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: white;
+  color: #0d253f !important;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.9);
+}
+
+.register-btn {
+  background-color: #01b4e4;
+  color: white !important;
+  padding: 8px 16px;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(1, 180, 228, 0.7);
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-btn:hover {
+  background-color: #90cea1;
+  color: #0d253f !important;
+  box-shadow: 0 0 12px rgba(144, 206, 161, 0.9);
+}
